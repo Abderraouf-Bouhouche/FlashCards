@@ -10,14 +10,3 @@ per-deck study sessions, progress statistics and daily review reminders.
   Easy adds a bonus, with a late-review boost
 - WorkManager-powered daily reminders when cards are due
 - Adaptive layouts: bottom navigation bar on phones, navigation rail on larger screens
-
-## Build
-
-```bash
-./gradlew :app:assembleDebug   # debug APK
-./gradlew :app:assembleRelease # signed release APK (needs keystore.properties)
-./gradlew :app:bundleRelease   # Play Store bundle (.aab)
-```
-
-Release signing is configured in `app/build.gradle.kts` via a
-`keystore.properties` file in the project root (never committed).
