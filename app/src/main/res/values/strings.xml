@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">FlashCards</string>
+
+    <string name="notification_channel_name">Study reminders</string>
+    <string name="notification_channel_description">A daily nudge when flashcards are due for review.</string>
+    <string name="notification_due_title">Time to review</string>
+    <plurals name="notification_due_message">
+        <item quantity="one">%1$d flashcard is waiting for you. A few minutes is enough.</item>
+        <item quantity="other">%1$d flashcards are waiting for you. A few minutes is enough.</item>
+    </plurals>
+    <string name="notification_test_title">Notifications are working</string>
+    <string name="notification_test_message">This is what your daily study reminder will look like.</string>
+</resources>
